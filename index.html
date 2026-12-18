@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PICS na Espera | Pausa do Cuidado</title>
+  <meta name="description" content="Guia sobre as Práticas Integrativas e Complementares em Saúde (PICS) do SUS, com pausas de relaxamento de 2 a 3 minutos para a sala de espera, puérperas, bebês e crianças.">
+  <meta name="theme-color" content="#123B33">
+  <meta property="og:title" content="PICS na Espera | Pausa do Cuidado">
+  <meta property="og:description" content="O que são as PICS, uma pausa guiada de 3 minutos, versão para puérperas com bebê no colo e uma brincadeira de respiração para crianças.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="PICS na Espera">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&family=Karla:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="PICS na Espera — início">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path d="M16 27c0-7 3.6-12.4 10.6-14.2C25.8 20.6 22.2 25.2 16 27Z" fill="currentColor" opacity=".9"/>
+          <path d="M16 27c0-8-3.6-14.2-10.6-16.6C5.4 18.2 9.4 24 16 27Z" fill="currentColor" opacity=".55"/>
+          <path d="M16 27v-6.4" stroke="#EFB33F" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span>PICS na Espera</span>
+      </a>
+      <nav class="nav" aria-label="Seções do site">
+        <a href="#pics">PICS</a>
+        <a href="#pausa">Pausa</a>
+        <a href="#puerperio">Puérperas</a>
+        <a href="#criancas">Crianças</a>
+        <a href="#seguranca">Segurança</a>
+        <a href="#fontes">Fontes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Práticas Integrativas e Complementares em Saúde · SUS</p>
+          <h1>Cuidado que cabe <em>na espera</em>.</h1>
+          <p class="lead">Uma pausa de 3 minutos para respirar, soltar o corpo e ficar com você. Para mulheres no puerpério, bebês no colo e crianças.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pausa">Começar a pausa</a>
+            <a class="btn btn-ghost" href="#pics">Entender as PICS</a>
+          </div>
+          <ul class="chips" aria-label="Resumo">
+            <li>29 PICS no SUS</li>
+            <li>3 min de pausa</li>
+            <li>Sem sair da cadeira</li>
+            <li>Participação opcional</li>
+          </ul>
+        </div>
+
+        <div class="hero-poster" aria-hidden="true">
+          <div class="poster-card">
+            <span class="poster-stamp">UEPA · Enfermagem</span>
+            <svg class="poster-sun" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+              <circle cx="32" cy="32" r="11"/>
+              <path d="M32 8v8M32 48v8M8 32h8M48 32h8M15 15l5.6 5.6M43.4 43.4 49 49M49 15l-5.6 5.6M20.6 43.4 15 49"/>
+            </svg>
+            <p class="poster-word">pausa</p>
+            <p class="poster-word alt">colo</p>
+            <p class="poster-word small">brincadeira</p>
+            <svg class="poster-wave" viewBox="0 0 200 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+              <path d="M2 12c14-9 28-9 42 0s28 9 42 0 28-9 42 0 28 9 42 0"/>
+            </svg>
+            <p class="poster-note">3 minutos, sem pressa.</p>
+          </div>
+          <span class="badge-round">opcional<br>sempre</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== O QUE SÃO AS PICS ===================== -->
+    <section class="section" id="pics">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="dot"></span> Entenda em 1 minuto</p>
+          <h2>O que são as <span class="wavy">PICS</span>?</h2>
+          <p class="section-lead">PICS são as <strong>Práticas Integrativas e Complementares em Saúde</strong>: práticas de cuidado oferecidas pelo SUS que olham a pessoa inteira — corpo, emoções, mente e convivência.</p>
+        </header>
+
+        <div class="cards-3">
+          <article class="card reveal">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 16-15 0 10-6 15-16 15Z"/><path d="M4 20c4-6 8-9 12-11"/></svg>
+            </span>
+            <h3>Cuidado que complementa</h3>
+            <p>São usadas junto ao atendimento convencional. <strong>Não substituem consulta, exame ou tratamento.</strong></p>
+          </article>
+          <article class="card reveal" style="--d:.08s">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2C5 8 7 6 9.4 6c1.2 0 2 .6 2.6 1.4C12.6 6.6 13.4 6 14.6 6 17 6 19 8 19 10.8 19 15.6 12 20 12 20Z"/></svg>
+            </span>
+            <h3>Escuta e vínculo</h3>
+            <p>Valorizam a escuta acolhedora, o vínculo e o autocuidado, respeitando o tempo e a história de cada pessoa.</p>
+          </article>
+          <article class="card reveal" style="--d:.16s">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+            </span>
+            <h3>Onde encontrar</h3>
+            <p>Na maioria das vezes, na UBS. A oferta varia por município e por unidade: pergunte na sua unidade quais práticas existem lá.</p>
+          </article>
+        </div>
+
+        <details class="acc reveal">
+          <summary>Ver as 29 PICS listadas pelo Ministério da Saúde</summary>
+          <div class="acc-body">
+            <p class="small">Lista oficial consultada em 2026. O número pode mudar: confira sempre no site do Ministério da Saúde.</p>
+            <ul class="pill-list">
+              <li>Apiterapia</li><li>Aromaterapia</li><li>Arteterapia</li><li>Ayurveda</li><li>Biodança</li>
+              <li>Bioenergética</li><li>Constelação familiar</li><li>Cromoterapia</li><li>Dança circular</li><li>Geoterapia</li>
+              <li>Hipnoterapia</li><li>Homeopatia</li><li>Imposição de mãos</li><li>Medicina antroposófica</li><li>Medicina Tradicional Chinesa – acupuntura</li>
+              <li>Meditação</li><li>Musicoterapia</li><li>Naturopatia</li><li>Osteopatia</li><li>Ozonioterapia</li>
+              <li>Plantas medicinais – fitoterapia</li><li>Quiropraxia</li><li>Reflexoterapia</li><li>Reiki</li><li>Shantala</li>
+              <li>Terapia Comunitária Integrativa</li><li>Terapia de florais</li><li>Termalismo social/crenoterapia</li><li>Yoga</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc reveal">
+          <summary>Algumas práticas em poucas palavras</summary>
+          <div class="acc-body">
+            <dl class="defs">
+              <dt>Meditação</dt>
+              <dd>Prática mental para focar a atenção, diminuir o pensamento repetitivo e favorecer o equilíbrio entre corpo, mente e emoções. É a base da pausa que fazemos neste site.</dd>
+              <dt>Yoga</dt>
+              <dd>Prática que combina posturas, respiração e relaxamento, com atenção ao corpo e à mente.</dd>
+              <dt>Dança circular</dt>
+              <dd>Danças em grupo, em círculo, com músicas e movimentos que trabalham vínculo, coordenação e bem-estar.</dd>
+              <dt>Musicoterapia</dt>
+              <dd>Uso da música e de seus elementos dentro de um processo terapêutico, conduzido por profissional habilitado. Por isso, música ambiente não é musicoterapia.</dd>
+              <dt>Shantala</dt>
+              <dd>Massagem para bebês e crianças feita por mães, pais ou cuidadores, com movimentos que favorecem o vínculo, o alongamento e a circulação.</dd>
+              <dt>Arteterapia</dt>
+              <dd>Uso da expressão artística como parte de um processo terapêutico conduzido por profissional habilitado.</dd>
+            </dl>
+            <p class="small">Resumos em linguagem simples, com base nas descrições oficiais do Ministério da Saúde. Cada prática tem seu próprio modo de uso e, algumas, exigem formação específica.</p>
+          </div>
+        </details>
+
+        <aside class="note-strip reveal">
+          <strong>Importante:</strong> as PICS são complementares e não substituem a medicina convencional. A oferta varia de município para município e nem toda UBS oferece todas as práticas.
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== PAUSA GUIADA ===================== -->
+    <section class="section section-mint" id="pausa">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="dot"></span> Experimente agora</p>
+          <h2>A Pausa do Cuidado: <span class="wavy">3 minutos</span> para respirar</h2>
+          <p class="section-lead">Uma pausa curta, opcional e sem sair do lugar. Pode ser feita sentada, com os olhos abertos ou fechados, e interrompida quando quiser. Baseada em <strong>Meditação</strong>, uma das PICS do SUS.</p>
+        </header>
+
+        <div class="timer-card reveal">
+          <div class="timer-visual" id="timer-visual">
+            <svg viewBox="0 0 220 220" role="img" aria-label="Círculo de progresso da pausa">
+              <circle class="ring-bg" cx="110" cy="110" r="92"></circle>
+              <circle class="ring-fg" id="ring" cx="110" cy="110" r="92"></circle>
+            </svg>
+            <div class="timer-center">
+              <span class="timer-time" id="timer-time">3:00</span>
+              <span class="timer-mode" id="timer-mode">pausa completa</span>
+            </div>
+          </div>
+
+          <div class="timer-panel">
+            <p class="timer-step" id="timer-step" aria-live="polite">Respire fundo. Quando quiser, comece.</p>
+            <div class="timer-actions">
+              <button class="btn btn-primary" id="btn-start" type="button">Iniciar pausa</button>
+              <button class="btn btn-ghost" id="btn-reset" type="button">Reiniciar</button>
+              <button class="btn btn-link" id="btn-short" type="button">Usar versão de 1 minuto</button>
+            </div>
+            <p class="micro">Sem som, sem tela para crianças e sem toque. Se você for chamada, encerre e vá ao atendimento.</p>
+          </div>
+        </div>
+
+        <div class="cards-2">
+          <article class="card reveal">
+            <h3>Por que uma pausa ajuda</h3>
+            <p>A espera costuma trazer tensão, pressa e preocupação. Uma pausa curta com respiração tranquila e movimentos leves ajuda a trazer a atenção para o momento presente e a soltar o corpo. É um cuidado de bem-estar — não um tratamento.</p>
+          </article>
+          <article class="card reveal" style="--d:.08s">
+            <h3>Como fazer</h3>
+            <ol class="steps-list">
+              <li>Pés no chão, ombros soltos.</li>
+              <li>3 respirações suaves, sem encher demais.</li>
+              <li>Esfregue as palmas e faça círculos com o polegar.</li>
+              <li>Solte os ombros e incline a cabeça de leve, sem girar.</li>
+              <li>Gire as palmas e incline o tronco de leve.</li>
+              <li>Uma última respiração e pronto.</li>
+            </ol>
+          </article>
+        </div>
+
+        <aside class="note-strip amber reveal">
+          <strong>Pare se sentir tontura, falta de ar ou dor.</strong> Respire normalmente e avise a equipe da UBS. Não force movimentos no pescoço nem prenda a respiração.
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== PUÉRPERAS ===================== -->
+    <section class="section" id="puerperio">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="dot"></span> Para mulheres no puerpério</p>
+          <h2>A Pausa do Colo: <span class="wavy">2 minutos</span> com o bebê no colo</h2>
+          <p class="section-lead">Feita para quem está com o bebê no colo, amamentando ou cuidando dele na espera. Não precisa soltar o bebê, mudar de posição, acordá-lo ou entregá-lo a ninguém.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl-card">
+            <span class="tl-time">0:00–0:20</span>
+            <h3>Acomode-se</h3>
+            <p>Fique como estiver mais confortável. Se estiver amamentando, só respire.</p>
+          </li>
+          <li class="tl-card">
+            <span class="tl-time">0:20–0:50</span>
+            <h3>Respire</h3>
+            <p>Puxe o ar pelo nariz, devagar, e solte pela boca, bem suave. Mais duas vezes.</p>
+          </li>
+          <li class="tl-card">
+            <span class="tl-time">0:50–1:30</span>
+            <h3>Mãos e ombros</h3>
+            <p>Abra e feche as mãos devagar. Encolha os ombros perto das orelhas e solte, 3 vezes.</p>
+          </li>
+          <li class="tl-card">
+            <span class="tl-time">1:30–2:00</span>
+            <h3>Finalize</h3>
+            <p>Uma última respiração. Se o bebê precisar, pare e cuide dele.</p>
+          </li>
+        </ol>
+        <p class="swipe-hint">Deslize para o lado para ver os 4 momentos →</p>
+
+        <div class="cards-2">
+          <article class="card reveal">
+            <h3>Um momento com o bebê</h3>
+            <ul class="check-list">
+              <li>Olhe para o bebê, se ele estiver acordado, e fale baixinho com ele.</li>
+              <li>Se quiser, cante ou cantarole uma música que você gosta.</li>
+              <li>Se o bebê dormiu, deixe dormir: só respire e relaxe.</li>
+              <li>Não é preciso fazer nada com o bebê. O colo já é cuidado.</li>
+            </ul>
+          </article>
+          <article class="card reveal" style="--d:.08s">
+            <h3>Para ter em mente</h3>
+            <ul class="check-list">
+              <li>Esta pausa não avalia o bebê nem a amamentação.</li>
+              <li>Se você sentir dor forte, tontura ou mal-estar, pare e procure a equipe da UBS.</li>
+              <li>Se tristeza ou cansaço pesarem muito, conte para a equipe de saúde. Existe ajuda.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CRIANÇAS ===================== -->
+    <section class="section section-sand" id="criancas">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="dot"></span> Para crianças de 3 a 8 anos</p>
+          <h2>O balão e a velinha: <span class="wavy">1 minuto</span> de calma brincando</h2>
+          <p class="section-lead">Uma brincadeira de respiração com um adulto por perto. Sem objetos, sem tela e sem tocar na criança.</p>
+        </header>
+
+        <div class="play-teaser reveal">
+          <div class="play-teaser-art" aria-hidden="true">
+            <div class="mini-scene">
+              <div class="balloon mini"></div>
+              <div class="balloon-string"></div>
+              <div class="candle"><span class="flame"></span></div>
+            </div>
+          </div>
+          <div class="play-teaser-copy">
+            <h3>Modo brincadeira</h3>
+            <p>Uma tela de cada vez, com letras grandes e botões grandes: enche o balão, sopra a velinha, três vezes. Feita para a criança fazer com um adulto do lado.</p>
+            <button class="btn btn-primary btn-big" id="btn-open-play" type="button">Começar a brincadeira</button>
+          </div>
+        </div>
+
+        <div class="cards-2">
+          <article class="card reveal">
+            <h3>Como brincar</h3>
+            <ol class="steps-list">
+              <li>O adulto pergunta se a criança quer brincar e senta ao lado dela.</li>
+              <li>A criança põe a própria mão na barriga.</li>
+              <li>“Enche a barriga como um balão” (inspira pelo nariz).</li>
+              <li>“Sopra a velinha bem devagar” (expira pela boca).</li>
+              <li>3 vezes. Depois, descansa.</li>
+            </ol>
+          </article>
+          <article class="card reveal" style="--d:.08s">
+            <h3>Cuidados</h3>
+            <ul class="check-list">
+              <li>Sempre com um adulto responsável junto.</li>
+              <li>Só 3 sopros suaves: soprar demais pode dar tontura.</li>
+              <li>Se a criança não quiser, não insista.</li>
+              <li>Sem balões de verdade, bexigas, objetos pequenos ou telas.</li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="note-strip reveal">
+          <strong>Bebês menores de 2 anos:</strong> preferem colo, voz e olhar. Nada de tela para eles. Se você está com um bebê, use a <a href="#puerperio">Pausa do Colo</a>.
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== SEGURANÇA ===================== -->
+    <section class="section section-mint" id="seguranca">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="dot"></span> Antes de começar</p>
+          <h2>Segurança: pode, evite, pare</h2>
+        </header>
+        <div class="cards-3">
+          <article class="card card-ok reveal">
+            <h3>Pode</h3>
+            <ul class="check-list">
+              <li>Ficar sentada(o), do jeito que estiver.</li>
+              <li>Manter os olhos abertos.</li>
+              <li>Fazer só o que quiser (só respirar já vale).</li>
+              <li>Parar quando quiser, sem explicar.</li>
+              <li>Ficar com o bebê no colo.</li>
+              <li>Fazer com acompanhante junto.</li>
+            </ul>
+          </article>
+          <article class="card card-warn reveal" style="--d:.08s">
+            <h3>Evite</h3>
+            <ul class="check-list">
+              <li>Prender a respiração ou forçar o ar.</li>
+              <li>Girar o pescoço ou forçar alongamento.</li>
+              <li>Levantar da cadeira durante a pausa.</li>
+              <li>Tocar outras pessoas ou o bebê de outra pessoa.</li>
+              <li>Usar cheiros, óleos, ervas ou sachês.</li>
+              <li>Insistir com quem recusou.</li>
+            </ul>
+          </article>
+          <article class="card card-stop reveal" style="--d:.16s">
+            <h3>Pare e procure a equipe se</h3>
+            <ul class="check-list">
+              <li>Sentir tontura, falta de ar ou enjoo.</li>
+              <li>Sentir dor ou desconforto.</li>
+              <li>For chamada(o) para o atendimento.</li>
+              <li>O bebê ou a criança ficarem incomodados.</li>
+              <li>Alguém passar mal por perto.</li>
+            </ul>
+            <p class="small">Respire normalmente e avise alguém da UBS. Não faça diagnóstico nem medique ninguém.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE A AÇÃO ===================== -->
+    <section class="section" id="acao">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="dot"></span> Sobre este material</p>
+          <h2>A ação na sala de espera</h2>
+          <p class="section-lead">Este site é parte de uma ação educativa de estudantes de Enfermagem da UEPA (5º semestre), na sala de espera de uma UBS. A atividade foi autorizada e é supervisionada.</p>
+        </header>
+
+        <div class="cards-3">
+          <article class="card reveal">
+            <h3>O que fazemos</h3>
+            <p>Uma abertura curta sobre as PICS, a Pausa do Cuidado de 3 minutos (com a Pausa do Colo para puérperas) e a entrega de um cartão com QR code para este site.</p>
+          </article>
+          <article class="card reveal" style="--d:.08s">
+            <h3>O que não é</h3>
+            <p>Não é consulta, sessão terapêutica, diagnóstico, prescrição ou promessa de cura. Não substitui o atendimento da UBS.</p>
+          </article>
+          <article class="card reveal" style="--d:.16s">
+            <h3>Base do cuidado</h3>
+            <p>A pausa é baseada em Meditação (PICS). As ações seguem a PNPIC e o escopo da Enfermagem, com supervisão do professor e do preceptor.</p>
+          </article>
+        </div>
+
+        <details class="acc reveal">
+          <summary>Levar para a tela inicial do celular</summary>
+          <div class="acc-body">
+            <p class="small">O site funciona como um app: abre em tela cheia, com ícone na tela inicial, e depois de aberto uma vez pode funcionar sem internet.</p>
+            <div class="cards-2" style="margin:16px 0 0;">
+              <div>
+                <h3>iPhone e iPad</h3>
+                <ol class="steps-list">
+                  <li>Abra o site no <strong>Safari</strong>.</li>
+                  <li>Toque em Compartilhar (o quadrado com a seta).</li>
+                  <li>Escolha <strong>Adicionar à Tela de Início</strong>.</li>
+                  <li>Confirme em <strong>Adicionar</strong>.</li>
+                </ol>
+                <p class="small">No iPhone, use o Safari: outros navegadores não têm essa opção.</p>
+              </div>
+              <div>
+                <h3>Android</h3>
+                <ol class="steps-list">
+                  <li>Abra o site no Chrome.</li>
+                  <li>Toque no menu ⋮ (três pontinhos).</li>
+                  <li>Escolha <strong>Adicionar à tela inicial</strong> ou <strong>Instalar app</strong>.</li>
+                  <li>Confirme.</li>
+                </ol>
+                <button class="btn btn-ghost" id="btn-install" type="button" hidden>Instalar o app agora</button>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <aside class="note-strip reveal">
+          <strong>Para quem está avaliando:</strong> o material completo da ação (roteiro, cola de bolso, ficha de registro, cartaz e fundamentação) está no pacote entregue ao grupo e ao professor.
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== FONTES ===================== -->
+    <section class="section section-sand" id="fontes">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="dot"></span> Para saber mais</p>
+          <h2>Fontes oficiais</h2>
+        </header>
+        <ul class="source-list">
+          <li class="reveal"><a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/p/pics" target="_blank" rel="noopener">Ministério da Saúde — Práticas Integrativas e Complementares em Saúde (PICS)</a></li>
+          <li class="reveal"><a href="https://www.gov.br/saude/pt-br/composicao/saps/pics/pnpic" target="_blank" rel="noopener">Ministério da Saúde — Política Nacional de Práticas Integrativas e Complementares (PNPIC)</a></li>
+          <li class="reveal"><a href="https://www.gov.br/saude/pt-br/composicao/saps/pics/faq" target="_blank" rel="noopener">Ministério da Saúde — Perguntas frequentes sobre PICS</a></li>
+          <li class="reveal"><a href="https://www.gov.br/saude/pt-br/composicao/saps/pics/legislacao" target="_blank" rel="noopener">Ministério da Saúde — Legislação das PICS</a></li>
+          <li class="reveal"><a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2006/prt0971_03_05_2006.html" target="_blank" rel="noopener">Portaria GM/MS nº 971, de 3 de maio de 2006 (criação da PNPIC)</a></li>
+          <li class="reveal"><a href="https://cnes2.datasus.gov.br/" target="_blank" rel="noopener">Cadastro Nacional de Estabelecimentos de Saúde (CNES)</a></li>
+        </ul>
+        <p class="small">Conteúdo informativo com base em fontes oficiais consultadas em 2026. Sempre confirme a lista atual de PICS e a oferta local nos canais do Ministério da Saúde e do município.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">PICS na Espera</p>
+        <p class="small">Pausa do Cuidado + Pausa do Colo · Estudantes de Enfermagem — UEPA</p>
+      </div>
+      <p class="small footer-note">Atividade educativa autorizada e supervisionada. Não é documento oficial da UBS, do Ministério da Saúde ou da UEPA. Não substitui orientação de profissional de saúde.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== MODO BRINCADEIRA ===================== -->
+  <dialog class="play" id="play-dialog" aria-labelledby="play-title">
+    <div class="play-inner" id="play-inner">
+      <button class="play-close" id="play-close" type="button" aria-label="Fechar a brincadeira">×</button>
+      <div class="play-dots" id="play-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="play-scene" aria-hidden="true">
+        <div class="balloon" id="play-balloon"></div>
+        <div class="balloon-string"></div>
+        <div class="candle big"><span class="flame" id="play-flame"></span></div>
+      </div>
+      <p class="play-kicker">Modo brincadeira</p>
+      <h2 class="play-title" id="play-title">Vamos brincar de balão e velinha?</h2>
+      <p class="play-text" id="play-text" aria-live="polite">Chame um adulto para ficar junto. A brincadeira dura 1 minuto e é só respirar.</p>
+      <div class="play-actions">
+        <button class="btn btn-primary btn-big" id="play-action" type="button">Começar</button>
+        <button class="btn btn-link" id="play-exit" type="button">Fechar</button>
+      </div>
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="wrap small" style="padding:16px 20px;">A pausa guiada com cronômetro e a brincadeira precisam de JavaScript. O restante do conteúdo funciona normalmente.</p>
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
